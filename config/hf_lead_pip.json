@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "calibre_keys": [25],
+  "radius_px": 112.0,
+  "size": 1.25,
+  "opacity": 0.9,
+  "colour": "ffffff",
+  "colour_ready": "40ff60"
+}
