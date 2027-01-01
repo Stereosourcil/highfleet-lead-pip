@@ -1,6 +1,6 @@
 [package]
 name = "hf-lead-pip"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2021"
 description = "Lead pip for the 180 mm guns: shows around the player's ship where to aim to hit the target (HighFleet Steam 1.163)"
 
