@@ -4,7 +4,7 @@ A mod for **HighFleet** (Steam version 1.163) that shows you where to aim your 1
 
 ![The lead pip in combat](docs/lead_pip.gif)
 
-*The diamond turns green, the shells go out, and they land. The box in the corner is a close-up of my ship, added for this GIF.*
+*The diamond turns green, the shells go out, and they land.*
 
 ## Why I made it
 
